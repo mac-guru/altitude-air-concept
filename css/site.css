@@ -564,3 +564,8 @@ footer a:hover{color:var(--yel)}
 .hot .pic::after,.card .tag{}
 .th-cap .tag,.cap .tag,.slide .tag{background:var(--yel);color:var(--navy)}
 .tours-chips a,.chips a{white-space:nowrap}
+/* buttons back to blue */
+:root{--btn:#1f5fbf;--btn-d:#174a96}
+.btn-p,.quote .btn-p,.btn-p.btn-s{background:var(--btn);color:#fff}
+.btn-p:hover{background:var(--btn-d)}
+.bar a:last-child{background:var(--btn);color:#fff}
