@@ -575,3 +575,17 @@ footer a:hover{color:var(--yel)}
 .head h2,.phead h1{margin-top:0}
 .top .right{margin-left:auto}
 @media (max-width:960px){.top .right{margin-left:auto}.menu-btn{margin-left:0}}
+/* yellow CTA band and footer (trial) */
+.cta-band .wrap{background:var(--yel);color:var(--navy)}
+.cta-band h2{color:var(--navy)}
+.cta-band .sub{color:#5a4a00}
+.cta-band .btn-o{background:#fff;border-color:#fff}
+footer{background:var(--yel);color:#4a3d00}
+footer h4,footer b,footer .logo{color:var(--navy)}
+footer a{color:var(--navy)}
+footer a:hover{color:#000;text-decoration:underline}
+footer hr,footer .foot-line{border-color:rgba(27,31,42,.2)}
+footer .copy,footer small{color:#5a4a00}
+footer .wrap.copy{border-top-color:rgba(27,31,42,.2);color:#5a4a00}
+footer .flogo{color:var(--navy)}
+footer p{color:#4a3d00}
