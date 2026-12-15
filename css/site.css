@@ -654,3 +654,7 @@ footer a{color:var(--ink)}
 footer a:hover{color:var(--gold);text-decoration:none}
 footer p{color:var(--mute)}
 footer .wrap.copy{border-top-color:var(--line);color:var(--mute)}
+/* yellow info boxes, no red edge */
+.safety.four .sf,.sf.red{background:var(--sky);border:1px solid #f3dd8a;border-left:1px solid #f3dd8a}
+.sf{border-left:3px solid var(--yel)}
+.safety.four .sf{border-left:1px solid #f3dd8a}
