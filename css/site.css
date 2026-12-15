@@ -599,3 +599,51 @@ footer p{color:#4a3d00}
 /* no bottom bar */
 .bar{display:none!important}
 @media (max-width:600px){body{padding-bottom:0}}
+/* compact calculator on phones */
+@media (max-width:600px){
+  .quick{padding:16px;border-radius:16px}
+  .quick h2{font-size:18px;margin-bottom:6px}
+  .quick .f{margin-bottom:8px}
+  .quick label{font-size:12.5px;margin-bottom:3px}
+  .quick input,.quick select{padding:9px 11px;font-size:14px}
+  .quick .chips,.quick #qchips{display:none}
+  .quick .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .quick .qout{padding:10px 12px;margin-bottom:10px}
+  .quick .qout b,.quick .qout .big{font-size:22px}
+  .quick .qout small,.quick .qout span{font-size:12px}
+  .quick .btn{padding:11px 16px;font-size:14px}
+  .quick .fine{font-size:11.5px;margin-top:8px}
+  .banner .cap{min-height:50vh}
+}
+/* compact tour cards and tour pages on phones */
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr 1fr;gap:12px}
+  .card .pic{aspect-ratio:4/3}
+  .card .body,.card-body{padding:10px 12px}
+  .card h3{font-size:14.5px}
+  .card .desc,.card p{display:none}
+  .card .facts,.card .route{display:none}
+  .card .price b,.card .pb b{font-size:16px}
+  .card .price small,.card .pb small{font-size:10.5px}
+  .card .btn{padding:8px 10px;font-size:12.5px}
+  .hot-body{padding:16px}
+  .hot-body .ticks{display:none}
+  .hot-body h3{font-size:18px}
+  .tour-hero{min-height:300px}
+  .th-cap h1{font-size:28px}
+  .bookcard{padding:16px}
+  .tour .body,.tour-body{padding:16px}
+  .tour h3{font-size:18px}
+  .plan li{font-size:14px}
+}
+@media (max-width:600px){
+  .card .desc,.card .facts,.card .route{display:none!important}
+  .card .body{padding:10px 12px}
+  .card .price-row{margin-top:6px}
+  .card .btns{gap:6px;margin-top:8px}
+  .tour{grid-template-columns:1fr}
+  .tour-pic{aspect-ratio:16/10}
+  .tour-pic img{height:100%;object-fit:cover}
+  .tour-body{padding:16px}
+  .tour .plan li{font-size:14px}
+}
