@@ -596,3 +596,6 @@ footer p{color:#4a3d00}
   .banner .cap h1{font-size:clamp(36px,10vw,48px)}
   .banner-grid{padding:24px 0 40px}
 }
+/* no bottom bar */
+.bar{display:none!important}
+@media (max-width:600px){body{padding-bottom:0}}
