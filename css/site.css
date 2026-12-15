@@ -647,3 +647,10 @@ footer p{color:#4a3d00}
   .tour-body{padding:16px}
   .tour .plan li{font-size:14px}
 }
+/* white footer */
+footer{background:#fff;color:var(--mute);border-top:1px solid var(--line)}
+footer b,footer .flogo{color:var(--navy)}
+footer a{color:var(--ink)}
+footer a:hover{color:var(--gold);text-decoration:none}
+footer p{color:var(--mute)}
+footer .wrap.copy{border-top-color:var(--line);color:var(--mute)}
