@@ -573,3 +573,5 @@ footer a:hover{color:var(--yel)}
 .tag{display:none}
 .tag.hot,.th-cap .tag,.quote .tag{display:inline-block}
 .head h2,.phead h1{margin-top:0}
+.top .right{margin-left:auto}
+@media (max-width:960px){.top .right{margin-left:auto}.menu-btn{margin-left:0}}
