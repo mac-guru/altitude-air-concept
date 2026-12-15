@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Altitude Air concept</title>
+<meta name="description" content="Helicopter tours, mountain rescue and charter flights from Kathmandu. Design concept for the new Altitude Air website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 92 66%27%3E%3Cpath d=%27M32 0 66 66 32 49 0 66Z%27 fill=%27%232a62b5%27/%3E%3Cpath d=%27M58 0 92 66 58 49 25 66Z%27 fill=%27%23d9291c%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/rates.js"></script></head>
+<body>
+<div class="note">Design concept · content to be approved by Altitude Air</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Altitude Air home"><svg viewBox="0 0 92 66" aria-hidden="true"><path d="M32 0 66 66 32 49 0 66Z" fill="#2a62b5"/><path d="M58 0 92 66 58 49 25 66Z" fill="#d9291c"/><path d="M45 25 58 49 45.500 55.500 33 49.500Z" fill="#4b2382"/></svg>Altitude Air</a>
+    <nav class="nav" aria-label="Main"><a href="index.html" class=on>Home</a><a href="tours.html">Tours</a><a href="rescue.html">Rescue</a><a href="charter.html">Charter</a><a href="fleet.html">Fleet & crew</a><a href="about.html">About us</a><a href="estimate.html">Estimate cost</a></nav>
+    <div class="right">
+      <a class="rescue-link" href="tel:+9779801249907"><small>24/7 rescue</small><b>+977 980 124 9907</b></a>
+      <a class="btn btn-p btn-s" href="estimate.html">Book a flight</a>
+      <button class="btn btn-o btn-s menu-btn" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" hidden><a href="index.html" class=on>Home</a><a href="tours.html">Tours</a><a href="rescue.html">Rescue</a><a href="charter.html">Charter</a><a href="fleet.html">Fleet & crew</a><a href="about.html">About us</a><a href="estimate.html">Estimate cost</a></nav>
+</header>
+
+<section class="banner" id="top">
+  <div class="slides"><div class="slide on" style="background-image:url(img/hero.webp)"></div><div class="slide" style="background-image:url(img/peaks.webp)"></div><div class="slide" style="background-image:url(img/longline.webp)"></div><div class="slide" style="background-image:url(img/sky.webp)"></div></div>
+  <div class="wrap banner-grid">
+    <div class="cap" id="cap"><h1>Breakfast facing Everest</h1><p hidden>Land at Kala Patthar and be back in Kathmandu by noon.</p><div class="hero-cta"><a class="btn btn-o" href="tours.html">See all tours</a><a class="btn btn-r" href="tel:+9779801249907">Rescue +977 980 124 9907</a></div></div>
+    <form class="quick" id="quick">
+      <span class="tag">Price calculator</span>
+      <h2>Check a price in seconds</h2>
+      <div class="f search"><label for="qsector">Where do you want to fly?</label><input id="qsector" type="text" autocomplete="off" placeholder="Search a sector, e.g. Lukla, Gosaikunda, Muktinath" value="Everest Base Camp Helicopter Tour"><ul class="results" id="qlist" hidden></ul><input type="hidden" id="qid" value="everest"></div>
+      <div class="chips small" id="qchips"><span>Popular:</span><a href="#" data-pick="everest">Everest tour</a><a href="#" data-pick="everest-area-lukla">Lukla</a><a href="#" data-pick="everest-area-everest-base-camp">Everest BC</a><a href="#" data-pick="rolwaling-an-gosaikunda">Gosaikunda</a><a href="#" data-pick="annapurna-an-jomsom">Jomsom</a><a href="#" data-pick="annapurna-an-muktinath">Muktinath</a></div>
+      <div class="row">
+        <div class="f"><label for="qpax">Passengers</label><select id="qpax"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+        <div class="f" id="qshuttleF" hidden><label for="qshuttle">Shuttle</label><select id="qshuttle"><option value="1">Single</option><option value="2">Double</option></select></div>
+        <div class="f" id="qdateF"><label for="qdate">Date</label><input id="qdate" type="date"></div>
+      </div>
+      <div class="qout"><small id="qLabel">Private helicopter</small><b id="qPrice">USD 6,102</b><span id="qPer">about USD 2,034 per person</span></div>
+      <button class="btn btn-p" type="submit" style="width:100%">Full estimate and booking</button>
+      <p class="fine" id="qNote">Tour prices from Altitude Air. Permits and airport tax are extra.</p>
+    </form>
+  </div>
+  <button type="button" class="arrow prev" aria-label="Previous slide">&#8249;</button>
+  <button type="button" class="arrow next" aria-label="Next slide">&#8250;</button>
+  <div class="dots" role="tablist"><button type="button" aria-label="Slide 1" class=on></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button></div>
+</section>
+
+<section class="statsbar">
+  <div class="wrap">
+    <div class="stats">
+      <div><b>2016</b><span>Flying from Kathmandu since</span></div>
+      <div><b>2 × H125</b><span>Airbus helicopters, maintained in-house</span></div>
+      <div><b>24/7</b><span>Rescue and medical evacuation line</span></div>
+      <div><b>CAAN</b><span>Licensed by the Civil Aviation Authority of Nepal</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hot">
+  <div class="wrap">
+    <div class="head"><div><span class="tag hot">Current hot selling package</span><h2 style="margin-top:10px">Everest Base Camp Helicopter Tour</h2><p class="sub">Our most requested flight this season. Private helicopter, three landings, breakfast at 3,880 m.</p></div></div>
+    <div class="hotpk">
+      <div class="hot-pic"><img src="img/everest.webp" alt="Helicopter above Khumbu with Everest in view"><span class="tag">Most booked</span></div>
+      <div class="hot-body">
+        <div class="facts"><span>Duration <b>About 5 hours</b></span><span>Max altitude <b>5,545 m</b></span><span>Group <b>Up to 5</b></span><span>Check-in <b>06:15</b></span></div>
+        <p class="route">Kathmandu → Lukla → Kala Patthar → Hotel Everest View → Kathmandu</p>
+        <ul class="ticks">
+          <li>About 10 minutes on the ground at Kala Patthar, facing Everest</li>
+          <li>Breakfast at Hotel Everest View, about 45 minutes</li>
+          <li>Oxygen on board, refuelling stop at Lukla</li>
+          <li>Full refund if the flight is cancelled for weather</li>
+        </ul>
+        <div class="price-row"><div><small>Private helicopter, up to 5</small><b>USD 6,102</b><em>about USD 1,220 per person for 5</em></div><div class="btns"><a class="btn btn-o" href="tour-everest.html">Details</a><a class="btn btn-p" href="tour-everest.html#book">Book now</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="paths">
+      <a class="path yel" href="tours.html"><h3>Helicopter tours</h3><p>Everest, Langtang, Muktinath and Gosaikunda. Private helicopter for up to 5 passengers, back in Kathmandu by lunch.</p><span>Tours and prices →</span></a>
+      <a class="path red" href="rescue.html"><h3>Mountain rescue</h3><p>Medical evacuation and longline rescue from trekking routes and peaks. Call any hour of the day.</p><span>Rescue page →</span></a>
+      <a class="path" href="charter.html"><h3>Charter and cargo</h3><p>Point-to-point flights, cargo sling, filming, survey and heli-ski for agencies, companies and expeditions.</p><span>Charter services →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="tours">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag">Helicopter tours</span><h2 style="margin-top:10px">Four flights from Kathmandu</h2><p class="sub">Prices are for the whole helicopter, up to 5 passengers. Shared seats are available on request.</p></div>
+      <a class="btn btn-o" href="tours.html">All tour details</a>
+    </div>
+    <div class="cards"><article class="card" id="c-everest">
+  <div class="pic"><img src="img/everest.webp" alt="Helicopter above Khumbu with Everest in view" loading="lazy"><span class="tag">Most booked</span></div>
+  <div class="body">
+    <h3>Everest Base Camp Helicopter Tour</h3>
+    <div class="facts"><span>Duration <b>About 5 hours</b></span><span>Max altitude <b>5,545 m</b></span><span>Group <b>Up to 5</b></span></div>
+    <p class="route">Kathmandu → Lukla → Kala Patthar → Hotel Everest View → Kathmandu</p>
+    <p class="desc">Fly up the Dudh Koshi valley, land at Kala Patthar for a close view of Everest, then breakfast at Hotel Everest View before the flight home.</p>
+    <div class="price-row"><div><small>Private helicopter</small><b>USD 6,102</b></div><div class="btns"><a class="btn btn-o btn-s" href="tour-everest.html">Details</a><a class="btn btn-p btn-s" href="estimate.html?tour=everest">Estimate</a></div></div>
+  </div>
+</article><article class="card" id="c-langtang">
+  <div class="pic"><img src="img/langtang.webp" alt="Langtang valley from the air" loading="lazy"><span class="tag">Half day</span></div>
+  <div class="body">
+    <h3>Langtang and Kyanjin Gompa</h3>
+    <div class="facts"><span>Duration <b>About 2.5 hours</b></span><span>Max altitude <b>3,870 m</b></span><span>Group <b>Up to 5</b></span></div>
+    <p class="route">Kathmandu → Kyanjin Gompa → Kathmandu</p>
+    <p class="desc">North over Shivapuri and into the Langtang valley. Breakfast in a tea house at Kyanjin, close to the monastery and the cheese factory, with Langtang Lirung above.</p>
+    <div class="price-row"><div><small>Private helicopter</small><b>USD 2,260</b></div><div class="btns"><a class="btn btn-o btn-s" href="tour-langtang.html">Details</a><a class="btn btn-p btn-s" href="estimate.html?tour=langtang">Estimate</a></div></div>
+  </div>
+</article><article class="card" id="c-muktinath">
+  <div class="pic"><img src="img/muktinath.webp" alt="Muktinath temple area from the air" loading="lazy"><span class="tag">Pilgrimage</span></div>
+  <div class="body">
+    <h3>Muktinath Darshan by Helicopter</h3>
+    <div class="facts"><span>Duration <b>About 4 hours</b></span><span>Max altitude <b>3,800 m</b></span><span>Group <b>Up to 5</b></span></div>
+    <p class="route">Kathmandu → Kali Gandaki gorge → Muktinath → Kathmandu</p>
+    <p class="desc">West along the Himalaya, over the Kali Gandaki gorge, to the temple at Muktinath. Time on the ground for darshan and the 108 water spouts.</p>
+    <div class="price-row"><div><small>Private helicopter</small><b>USD 5,537</b></div><div class="btns"><a class="btn btn-o btn-s" href="tour-muktinath.html">Details</a><a class="btn btn-p btn-s" href="estimate.html?tour=muktinath">Estimate</a></div></div>
+  </div>
+</article><article class="card" id="c-gosaikunda">
+  <div class="pic"><img src="img/gosaikunda.webp" alt="Gosaikunda lake from the air" loading="lazy"><span class="tag">Pilgrimage</span></div>
+  <div class="body">
+    <h3>Gosaikunda Lake Helicopter Tour</h3>
+    <div class="facts"><span>Duration <b>About 1.5 hours</b></span><span>Max altitude <b>4,380 m</b></span><span>Group <b>Up to 5</b></span></div>
+    <p class="route">Kathmandu → Gosaikunda → Kathmandu</p>
+    <p class="desc">Half an hour beside the sacred lake at 4,380 m, without the multi-day trek. Popular around Janai Purnima in August.</p>
+    <div class="price-row"><div><small>Private helicopter</small><b>NPR 170,000</b></div><div class="btns"><a class="btn btn-o btn-s" href="tour-gosaikunda.html">Details</a><a class="btn btn-p btn-s" href="estimate.html?tour=gosaikunda">Estimate</a></div></div>
+  </div>
+</article></div>
+    <p class="fine">Park permits and airport tax differ by tour and are confirmed with your quote. Departure times can change with weather and air traffic. A flight cancelled for weather is refunded in full.</p>
+  </div>
+</section>
+
+<section class="sec" id="rescue">
+  <div class="wrap">
+    <div class="rescue">
+      <div>
+        <span class="tag" style="color:var(--red);background:#fff">Rescue and medical evacuation</span>
+        <h2 style="margin-top:12px">Someone needs help on the mountain?</h2>
+        <a class="tel" href="tel:+9779801249907">+977 980 124 9907</a>
+        <p>Our crews fly medical evacuations and human longline rescues, for places where a helicopter cannot land. They have lifted climbers from Ama Dablam, Himlung and Lobuche Peak.</p>
+        <p style="margin-top:16px"><a class="btn btn-r" href="rescue.html">How a rescue works</a></p>
+      </div>
+      <div class="pic"><img src="img/longline.webp" alt="Longline rescue below an Altitude Air helicopter" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="charter">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag">Charter and cargo</span><h2 style="margin-top:10px">When the road ends, we carry on</h2><p class="sub">Tell us what has to move, where and when. We plan the aircraft, fuel and landing sites.</p></div>
+      <a class="btn btn-p" href="charter.html">Charter services</a>
+    </div>
+    <div class="grid3">
+      <div class="svc"><div class="ic">01</div><h3>Private charter</h3><p>Point to point across Nepal for families, companies and trekking agencies.</p></div>
+      <div class="svc"><div class="ic">02</div><h3>Cargo sling</h3><p>Building material and expedition loads, set down where there is no helipad.</p></div>
+      <div class="svc"><div class="ic">03</div><h3>Film and survey</h3><p>Aerial filming, photography and survey flights with a planned route.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="head"><div><span class="tag">Why Altitude Air</span><h2 style="margin-top:10px">Our own aircraft, our own crews, our own workshop</h2></div></div>
+    <div class="paths">
+      <a class="path" href="fleet.html"><h3>Two Airbus H125s</h3><p>9N-AMX and 9N-AON, the helicopter built for thin air, maintained by our own approved engineers at Kathmandu airport.</p><span>Fleet and crew →</span></a>
+      <a class="path" href="fleet.html#captains"><h3>Captains with 17,000 hours</h3><p>Four captains, led by Keshav P. Gauchan with 5,650 hours on the H125 alone, all flying Nepal's mountains every week.</p><span>Meet the captains →</span></a>
+      <a class="path" href="about.html"><h3>Flying since 2016</h3><p>Licensed by the Civil Aviation Authority of Nepal in 2015, flying from Kathmandu since October 2016. If the weather says no, we do not fly.</p><span>About us →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cta-band">
+  <div class="wrap">
+    <div><h2>Ready to plan a flight?</h2><p class="sub">Get an instant estimate, then send your request to our booking team.</p></div>
+    <div class="btns"><a class="btn btn-p" href="estimate.html">Estimate cost</a><a class="btn btn-o" href="https://wa.me/9779801249908" target="_blank" rel="noopener">WhatsApp us</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="flogo"><svg viewBox="0 0 92 66" aria-hidden="true"><path d="M32 0 66 66 32 49 0 66Z" fill="#2a62b5"/><path d="M58 0 92 66 58 49 25 66Z" fill="#d9291c"/><path d="M45 25 58 49 45.500 55.500 33 49.500Z" fill="#4b2382"/></svg>Altitude Air</div>
+      <p>Altitude Air Pvt. Ltd., Sinamangal, Kathmandu, Nepal<br>Helicopter tours, rescue and charter since 2016.</p>
+    </div>
+    <div><b>Pages</b><a href="index.html">Home</a><a href="tours.html">Tours</a><a href="rescue.html">Rescue</a><a href="charter.html">Charter</a><a href="fleet.html">Fleet & crew</a><a href="about.html">About us</a><a href="estimate.html">Estimate cost</a></div>
+    <div><b>Contact</b><a href="tel:+9779801249907">Rescue +977 980 124 9907</a><a href="tel:+9779801249908">Bookings +977 980 124 9908</a><a href="mailto:reservation@altitudeheli.com">reservation@altitudeheli.com</a><a href="tel:+97714116665">Head office +977 1 411 6665</a></div>
+    <div><b>Company</b><a href="fleet.html">Fleet and crew</a><a href="about.html">About us</a><a href="about.html#safety">Safety</a><a href="charter.html#rates">Charter rate sheet</a><a href="rescue.html#hazard">Report a hazard</a><a href="#">Facebook</a><a href="#">Instagram</a></div>
+  </div>
+  <div class="wrap copy">© Altitude Air Pvt. Ltd. · Licensed by the Civil Aviation Authority of Nepal</div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="red" href="tel:+9779801249907">Rescue</a>
+  <a class="green" href="https://wa.me/9779801249908" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="estimate.html">Estimate</a>
+</nav>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('mnav');b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o)})})();
+
+var $=function(i){return document.getElementById(i)},qs=null;
+function qcalc(){var s=qs||SECTOR_BY_ID[$('qid').value];if(!s)return;var p=+$('qpax').value,dbl=s.double&&$('qshuttle').value==='2',usd=dbl?s.double:s.usd;
+  $('qshuttleF').hidden=!s.double;$('qdateF').hidden=!!s.double;
+  $('qLabel').textContent=s.pkg?'Private helicopter, up to 5':'Charter rate, '+s.short+(dbl?', double shuttle':'');
+  $('qPrice').textContent='USD '+usd.toLocaleString('en-US');$('qPer').textContent='about USD '+Math.round(usd/p).toLocaleString('en-US')+' per person';
+  $('qNote').textContent=s.pkg?'Tour price from Altitude Air. Permits and airport tax are extra.':'Operators’ rate sheet effective 1 October 2024, excluding 13% VAT. Restricted-area permit and extra landings USD 200 each.'}
+sectorSearch($('qsector'),$('qlist'),function(s){qs=s;$('qid').value=s.id;qcalc()});
+['qpax','qshuttle'].forEach(function(i){$(i).addEventListener('change',qcalc)});qcalc();
+$('qchips').addEventListener('click',function(e){var a=e.target.closest('[data-pick]');if(!a)return;e.preventDefault();var s=SECTOR_BY_ID[a.dataset.pick];if(!s)return;qs=s;$('qid').value=s.id;$('qsector').value=s.name;qcalc()});
+$('quick').addEventListener('submit',function(e){e.preventDefault();var s=qs||SECTOR_BY_ID[$('qid').value];var q=s.pkg?'tour='+s.id:'type=charter&sector='+s.id+'&shuttle='+($('qshuttle').value||1);location.href='estimate.html?'+q+'&pax='+$('qpax').value+'&date='+$('qdate').value});
+var slides=document.querySelectorAll('.slide'),dots=document.querySelectorAll('.dots button'),cur=0,timer;
+var CAPS=[["Breakfast facing Everest","Land at Kala Patthar and be back in Kathmandu by noon."],["Flown by our own captains","Two Airbus H125s, maintained in our own workshop."],["Rescue, any hour","Medical evacuation and longline rescue from the high trails."],["Charter anywhere in Nepal","Passengers, cargo, filming and heli-ski."]];function show(n){slides[cur].classList.remove('on');dots[cur].classList.remove('on');cur=(n+slides.length)%slides.length;slides[cur].classList.add('on');dots[cur].classList.add('on');var c=$('cap');c.classList.add('fade');setTimeout(function(){c.querySelector('h1').textContent=CAPS[cur][0];c.querySelector('p').textContent=CAPS[cur][1];c.classList.remove('fade')},250)}
+function auto(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(function(){show(cur+1)},6000)}
+dots.forEach(function(d,i){d.addEventListener('click',function(){show(i);auto()})});auto();
+document.querySelector('.arrow.prev').addEventListener('click',function(){show(cur-1);auto()});document.querySelector('.arrow.next').addEventListener('click',function(){show(cur+1);auto()});
+var sx=null,sy=null,banner=document.querySelector('.banner');
+banner.addEventListener('touchstart',function(e){if(e.target.closest('.quick'))return;sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+banner.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){show(dx<0?cur+1:cur-1);auto()}});
+var mx=null;banner.addEventListener('mousedown',function(e){if(e.target.closest('.quick,button,a'))return;mx=e.clientX});banner.addEventListener('mouseup',function(e){if(mx===null)return;var dx=e.clientX-mx;mx=null;if(Math.abs(dx)>60){show(dx<0?cur+1:cur-1);auto()}});
+document.addEventListener('keydown',function(e){if(document.activeElement&&document.activeElement.closest('.quick'))return;if(e.key==='ArrowRight'){show(cur+1);auto()}if(e.key==='ArrowLeft'){show(cur-1);auto()}});
+</script>
+</body>
+</html>

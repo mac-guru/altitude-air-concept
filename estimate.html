@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimate cost · Altitude Air concept</title>
+<meta name="description" content="Estimate the cost of a helicopter tour or charter in Nepal and send a booking request to Altitude Air.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 92 66%27%3E%3Cpath d=%27M32 0 66 66 32 49 0 66Z%27 fill=%27%232a62b5%27/%3E%3Cpath d=%27M58 0 92 66 58 49 25 66Z%27 fill=%27%23d9291c%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/rates.js"></script></head>
+<body>
+<div class="note">Design concept · content to be approved by Altitude Air</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Altitude Air home"><svg viewBox="0 0 92 66" aria-hidden="true"><path d="M32 0 66 66 32 49 0 66Z" fill="#2a62b5"/><path d="M58 0 92 66 58 49 25 66Z" fill="#d9291c"/><path d="M45 25 58 49 45.500 55.500 33 49.500Z" fill="#4b2382"/></svg>Altitude Air</a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="tours.html">Tours</a><a href="rescue.html">Rescue</a><a href="charter.html">Charter</a><a href="fleet.html">Fleet & crew</a><a href="about.html">About us</a><a href="estimate.html" class=on>Estimate cost</a></nav>
+    <div class="right">
+      <a class="rescue-link" href="tel:+9779801249907"><small>24/7 rescue</small><b>+977 980 124 9907</b></a>
+      <a class="btn btn-p btn-s" href="estimate.html">Book a flight</a>
+      <button class="btn btn-o btn-s menu-btn" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" hidden><a href="index.html">Home</a><a href="tours.html">Tours</a><a href="rescue.html">Rescue</a><a href="charter.html">Charter</a><a href="fleet.html">Fleet & crew</a><a href="about.html">About us</a><a href="estimate.html" class=on>Estimate cost</a></nav>
+</header>
+
+<section class="phead phead-plain">
+  <div class="wrap one">
+    <span class="tag">Estimate cost</span>
+    <h1>What will my flight cost?</h1>
+    <p class="sub">Pick a tour or describe a charter, and see the price per helicopter and per person. Then send the request to our booking team. Nothing is charged here.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap est">
+    <form id="est" class="estform">
+      <div class="seg" role="tablist">
+        <label><input type="radio" name="type" value="tour" checked><span>Helicopter tour</span></label>
+        <label><input type="radio" name="type" value="charter"><span>Charter or cargo</span></label>
+      </div>
+
+      <div id="tourFields">
+        <div class="f"><label for="tour">Tour</label><select id="tour"><option value="everest">Everest Base Camp Helicopter Tour</option><option value="langtang">Langtang and Kyanjin Gompa</option><option value="muktinath">Muktinath Darshan by Helicopter</option><option value="gosaikunda">Gosaikunda Lake Helicopter Tour</option></select></div>
+        <div class="row">
+          <div class="f"><label for="pax">Passengers</label><select id="pax"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+          <div class="f"><label for="kg">Total passenger weight, kg</label><input id="kg" type="number" placeholder="e.g. 220"></div>
+        </div>
+        <div class="f"><label class="chk"><input type="checkbox" id="shared"> <span>I would share the helicopter with other passengers if possible</span></label></div>
+        <div class="f"><label class="chk"><input type="checkbox" id="extras" checked> <span>Include park permit and airport tax in the estimate</span></label></div>
+      </div>
+
+      <div id="charterFields" hidden>
+        <div class="f search"><label for="csector">Sector</label><input id="csector" type="text" autocomplete="off" placeholder="Search the rate sheet, e.g. Lukla, Jomsom, Kanchenjunga BC"><ul class="results" id="clist" hidden></ul><input type="hidden" id="cid"></div>
+        <div class="row">
+          <div class="f"><label for="cpax">Passengers or crew</label><select id="cpax"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+          <div class="f" id="cshuttleF" hidden><label for="cshuttle">Shuttle</label><select id="cshuttle"><option value="1">Single</option><option value="2">Double</option></select></div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="clandings">Extra or en-route landings</label><input id="clandings" type="number" min="0" value="0"></div>
+          <div class="f"><label for="cjob">Type of job</label><select id="cjob"><option value="pax">Passengers</option><option value="cargo">Cargo sling</option><option value="film">Filming or survey</option><option value="ski">Heli-ski</option></select></div>
+        </div>
+        <div class="f"><label class="chk"><input type="checkbox" id="cpermit"> <span>Restricted area (helicopter permit USD 200 per flight)</span></label></div>
+        <div class="f"><label class="chk"><input type="checkbox" id="chospital"> <span>Hospital touch (USD 200 per case)</span></label></div>
+        <div class="f"><label class="chk"><input type="checkbox" id="cvat" checked> <span>Include 13% VAT</span></label></div>
+      </div>
+
+      <div class="f"><label for="date">Date</label><input id="date" type="date"></div>
+      <div class="row">
+        <div class="f"><label for="name">Your name</label><input id="name" type="text"></div>
+        <div class="f"><label for="phone">WhatsApp or phone</label><input id="phone" type="tel"></div>
+      </div>
+      <div class="f">
+        <label>How would you like to book?</label>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="how" value="Just ask first" checked><div><b>Just ask first</b><span>No payment. We reply with a confirmed price.</span></div></label>
+          <label class="opt"><input type="radio" name="how" value="Hold with a deposit"><div><b>Hold it with a deposit</b><span>We send a payment link after we confirm the flight.</span></div></label>
+          <label class="opt"><input type="radio" name="how" value="Pay in full"><div><b>Pay in full</b><span>We send a payment link after we confirm the flight.</span></div></label>
+        </div>
+      </div>
+    </form>
+
+    <aside class="quote" aria-live="polite">
+      <div class="qhead"><span class="tag">Your estimate</span><div class="cur"><label><input type="radio" name="cur" value="USD" checked><span>USD</span></label><label><input type="radio" name="cur" value="NPR"><span>NPR</span></label></div></div>
+      <h2 id="qTitle">Everest Base Camp Helicopter Tour</h2>
+      <p id="qSub" class="sub" style="font-size:15px">About 5 hours · 3 passengers</p>
+      <table class="qt" id="qLines"></table>
+      <div class="qtotal"><small>Estimated total</small><b id="qTotal">–</b><span id="qPer"></span></div>
+      <p class="fine" id="qNote"></p>
+      <button class="btn btn-p" id="go" type="button" style="width:100%">Send this request on WhatsApp</button>
+      <div id="out" hidden></div>
+      <a class="btn btn-g" id="wa" href="#" target="_blank" rel="noopener" hidden style="width:100%;margin-top:10px">Open WhatsApp</a>
+    </aside>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="wrap" style="max-width:820px">
+    <div class="head"><div><span class="tag">How the estimate works</span><h2 style="margin-top:10px">What is in the number</h2></div></div>
+    <details open><summary>Tours</summary><p>The tour price is for the whole helicopter, up to 5 passengers. The per-person figure is the price divided by your group. If you tick sharing, we try to match you with other passengers on the same date, and you pay only your seats.</p></details>
+    <details><summary>Permits and airport tax</summary><p>National park permits and airport tax are charged per person and differ by tour. The figures here are examples and are confirmed with your quote.</p></details>
+    <details><summary>Charter</summary><p>Charter is charged by flight time, from take-off to landing, including the aircraft's return to base, plus any waiting time on the ground. The hourly rate shown is an example until Altitude Air confirms its tariff.</p></details>
+    <details><summary>Exchange rate</summary><p>NPR figures use an example rate of 135 NPR to 1 USD. Your invoice uses the rate on the day.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="flogo"><svg viewBox="0 0 92 66" aria-hidden="true"><path d="M32 0 66 66 32 49 0 66Z" fill="#2a62b5"/><path d="M58 0 92 66 58 49 25 66Z" fill="#d9291c"/><path d="M45 25 58 49 45.500 55.500 33 49.500Z" fill="#4b2382"/></svg>Altitude Air</div>
+      <p>Altitude Air Pvt. Ltd., Sinamangal, Kathmandu, Nepal<br>Helicopter tours, rescue and charter since 2016.</p>
+    </div>
+    <div><b>Pages</b><a href="index.html">Home</a><a href="tours.html">Tours</a><a href="rescue.html">Rescue</a><a href="charter.html">Charter</a><a href="fleet.html">Fleet & crew</a><a href="about.html">About us</a><a href="estimate.html">Estimate cost</a></div>
+    <div><b>Contact</b><a href="tel:+9779801249907">Rescue +977 980 124 9907</a><a href="tel:+9779801249908">Bookings +977 980 124 9908</a><a href="mailto:reservation@altitudeheli.com">reservation@altitudeheli.com</a><a href="tel:+97714116665">Head office +977 1 411 6665</a></div>
+    <div><b>Company</b><a href="fleet.html">Fleet and crew</a><a href="about.html">About us</a><a href="about.html#safety">Safety</a><a href="charter.html#rates">Charter rate sheet</a><a href="rescue.html#hazard">Report a hazard</a><a href="#">Facebook</a><a href="#">Instagram</a></div>
+  </div>
+  <div class="wrap copy">© Altitude Air Pvt. Ltd. · Licensed by the Civil Aviation Authority of Nepal</div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="red" href="tel:+9779801249907">Rescue</a>
+  <a class="green" href="https://wa.me/9779801249908" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="estimate.html">Estimate</a>
+</nav>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('mnav');b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o)})})();
+
+var TOURS={"everest":{name:"Everest Base Camp Helicopter Tour",usd:6102,npr:0,dur:"About 5 hours"},"langtang":{name:"Langtang and Kyanjin Gompa",usd:2260,npr:0,dur:"About 2.5 hours"},"muktinath":{name:"Muktinath Darshan by Helicopter",usd:5537,npr:0,dur:"About 4 hours"},"gosaikunda":{name:"Gosaikunda Lake Helicopter Tour",usd:0,npr:170000,dur:"About 1.5 hours"}};
+var RATE=135, PERMIT={everest:30,langtang:30,muktinath:30,gosaikunda:30}, TAX=5;
+var $=function(id){return document.getElementById(id)};
+var params=new URLSearchParams(location.search);
+if(params.get('tour')&&TOURS[params.get('tour')])$('tour').value=params.get('tour');
+if(params.get('type')==='charter')document.querySelector('input[name=type][value=charter]').checked=true;
+if(params.get('pax'))$('pax').value=params.get('pax');
+if(params.get('date'))$('date').value=params.get('date');
+var cs=null;var search=sectorSearch($('csector'),$('clist'),function(s){cs=s;$('cid').value=s.id;calc()});
+if(params.get('sector')&&SECTOR_BY_ID[params.get('sector')]){search.pick(params.get('sector'));if(params.get('shuttle'))$('cshuttle').value=params.get('shuttle')}
+if(params.get('pax'))$('cpax').value=params.get('pax');
+function money(v,c){if(c==='NPR')return 'NPR '+Math.round(v*RATE).toLocaleString('en-US');return 'USD '+Math.round(v).toLocaleString('en-US')}
+function calc(){
+  var type=document.querySelector('input[name=type]:checked').value, cur=document.querySelector('input[name=cur]:checked').value;
+  $('tourFields').hidden=type!=='tour';$('charterFields').hidden=type!=='charter';
+  var lines=[],total=0,per='',note='',title='',sub='';
+  if(type==='tour'){
+    var t=TOURS[$('tour').value],pax=+$('pax').value,base=t.usd||t.npr/RATE;
+    title=t.name;sub=t.dur+' · '+pax+' passenger'+(pax>1?'s':'');
+    var shared=$('shared').checked;
+    if(shared){var seat=base/5;lines.push(['Shared seats, '+pax+' × '+money(seat,cur),seat*pax]);total+=seat*pax;note='Shared price applies only if we can match you with other passengers on that date. Otherwise the private price applies.'}
+    else{lines.push(['Private helicopter, up to 5',base]);total+=base}
+    if($('extras').checked){var p=PERMIT[$('tour').value]*pax,x=TAX*pax;lines.push(['Park permit, '+pax+' × '+money(PERMIT[$('tour').value],cur),p]);lines.push(['Airport tax, '+pax+' × '+money(TAX,cur),x]);total+=p+x}
+    per='about '+money(total/pax,cur)+' per person';
+    var kg=+$('kg').value;if(kg&&kg>5*80&&$('tour').value==='everest')note+=' At this total weight the Kala Patthar landing is done in two lifts; the captain confirms on the day.';
+  }else{
+    var s=cs||SECTOR_BY_ID[$('cid').value],pax=+$('cpax').value;
+    if(!s){title='Pick a sector';sub='Search the rate sheet above';note='Rates from the operators’ joint sheet effective 1 October 2024.';}
+    else{
+      var dbl=s.double&&$('cshuttle').value==='2';$('cshuttleF').hidden=!s.double;
+      var base=dbl?s.double:s.usd;title=s.name;sub=s.area+(dbl?' · double shuttle':'')+' · '+pax+' on board';
+      lines.push(['Charter rate, whole helicopter'+(dbl?', double shuttle':''),base]);total+=base;
+      var nl=+$('clandings').value||0;if(nl){lines.push(['Extra landings, '+nl+' × USD 200',nl*200]);total+=nl*200}
+      if($('cpermit').checked){lines.push(['Restricted area permit',200]);total+=200}
+      if($('chospital').checked){lines.push(['Hospital touch',200]);total+=200}
+      if($('cvat').checked){var v=total*0.13;lines.push(['VAT 13%',v]);total+=v}
+      per='about '+money(total/pax,cur)+' per person';
+      note='Operators’ joint rate sheet effective 1 October 2024. Local taxes and fees outside the airport are extra. Cargo, filming and heli-ski are quoted on request.';
+    }
+  }
+  $('qTitle').textContent=title;$('qSub').textContent=sub;
+  $('qLines').innerHTML=lines.map(function(l){return '<tr><td>'+l[0]+'</td><td class="n">'+money(l[1],cur)+'</td></tr>'}).join('');
+  $('qTotal').textContent=money(total,cur);$('qPer').textContent=per;$('qNote').textContent=note;
+  return {title:title,sub:sub,total:money(total,cur),per:per};
+}
+document.querySelectorAll('#est input,#est select,.cur input').forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc)});
+calc();
+$('go').addEventListener('click',function(){
+  var q=calc(),how=document.querySelector('input[name=how]:checked').value;
+  var msg='Hello Altitude Air, I would like to '+(how==='Just ask first'?'ask about':'book')+' a flight.\n'+q.title+'\n'+q.sub+'\nEstimate: '+q.total+(q.per?' ('+q.per+')':'')+'\nDate: '+($('date').value||'flexible')+'\nName: '+$('name').value+'\nPhone: '+$('phone').value+'\nBooking: '+how;
+  $('out').textContent=msg;$('out').hidden=false;$('wa').hidden=false;$('wa').href='https://wa.me/9779801249908?text='+encodeURIComponent(msg);
+});
+</script>
+</body>
+</html>
