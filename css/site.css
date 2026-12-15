@@ -589,3 +589,10 @@ footer .copy,footer small{color:#5a4a00}
 footer .wrap.copy{border-top-color:rgba(27,31,42,.2);color:#5a4a00}
 footer .flogo{color:var(--navy)}
 footer p{color:#4a3d00}
+/* big banner on phones */
+@media (max-width:960px){
+  .banner{min-height:0}
+  .banner .cap{min-height:62vh;display:flex;flex-direction:column;justify-content:center}
+  .banner .cap h1{font-size:clamp(36px,10vw,48px)}
+  .banner-grid{padding:24px 0 40px}
+}
